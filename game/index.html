@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Neon Strikers FC — Browser Soccer</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    min-height: 100%;
+    background: #07131f;
+    color: #eef7ff;
+    font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+  }
+  body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 14px;
+    box-sizing: border-box;
+    background:
+      radial-gradient(900px 480px at 50% -80px, rgba(45, 212, 191, 0.20), transparent 65%),
+      radial-gradient(700px 420px at 85% 110%, rgba(251, 113, 133, 0.14), transparent 60%),
+      #07131f;
+  }
+  canvas {
+    display: block;
+    width: min(1280px, 100%);
+    height: auto;
+    aspect-ratio: 1280 / 800;
+    border-radius: 14px;
+    box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(148, 233, 255, 0.22);
+    background: #0b3d2e;
+    cursor: crosshair;
+    touch-action: none;
+  }
+  .hint {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.45;
+    text-align: center;
+    color: #b9d6e8;
+  }
+  .hint strong { color: #ffffff; }
+  kbd {
+    display: inline-block;
+    padding: 1px 6px;
+    border-radius: 5px;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-bottom-width: 2px;
+    background: rgba(255, 255, 255, 0.10);
+    font-family: inherit;
+    font-size: 12px;
+    color: #ffffff;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="800" aria-label="Neon Strikers FC soccer game"></canvas>
+<p class="hint">
+  <strong>Neon Strikers FC</strong> —
+  <kbd>WASD</kbd>/<kbd>Arrows</kbd> move ·
+  <kbd>Shift</kbd> sprint ·
+  <kbd>Space</kbd>/<kbd>J</kbd> pass or tackle ·
+  hold <kbd>K</kbd> or mouse to charge a shot ·
+  <kbd>Q</kbd> switch player ·
+  <kbd>P</kbd> pause · <kbd>M</kbd> mute
+</p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
